@@ -3,18 +3,17 @@
 
 *Blake Merryman*
 
-This is a brief introduction to using Apple's new Swift programming language for scripting. 
+This is a brief introduction to using Apple's new Swift programming language for scripting.
 
->
-> All examples were developed with and assume OS X Yosemite (v10.10.1) and have Xcode 6.1.1 set as the default development environment. See [Developer Setup](#user-content-developer-setup) for assistance if your setup does not match.
->
-> Tools Needed:
-> - Properly configured Mac for Development
-> - A Trusty Text Editor
-> - The Terminal
->
+All examples were developed with and assume OS X Yosemite (v10.10.1) and have Xcode 6.1.1 set as the default development environment. See [Developer Setup](#user-content-developer-setup) for assistance if your setup does not match.
+
+Tools Needed:
+- Properly configured Mac for Development
+- A Trusty Text Editor
+- The Terminal
+
 > *Please note that no IDEs were hurt in the making of this introduction*.
->
+
 
 
 
@@ -31,7 +30,7 @@ This is a brief introduction to using Apple's new Swift programming language for
     2. [Example 2](#user-content-example-2)
 - [Advanded Topics](#user-content-advanced-topics)
 - [Index of Scripts](#user-content-index-of-scripts)
-- [Developer Setup](#user-content-developer-setup) 
+- [Developer Setup](#user-content-developer-setup)
 
 
 
@@ -81,7 +80,7 @@ $ ./HelloWorld.swift
 
 > Note:  
 > You *can* skip the compile phase and run your script inline from the terminal like so:
-> 
+>
 > ```bash
 > $ swift HelloWorld.swift
 > ```
@@ -90,7 +89,7 @@ $ ./HelloWorld.swift
 
 
 <!-- NOTES FOR LATER:
-    * 
+    *
     * Execution of code is top down (procedural). *Everything* is dependent on what comes before it.
 -->
 
@@ -153,7 +152,7 @@ $ swift argument.swift The quick brown fox "jumped over the lazy dog"
 3 - brown  
 4 - fox  
 5 - jumped over the lazy dog  
-``` 
+```
 
 #### 4th Run - Escaped Spaces
 
@@ -207,7 +206,7 @@ You should get something like
 /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc
 ```
 
-*If you are on OS X Yosemite and running Xcode 6.1, no further action is required; you can access the compiler with ```swiftc``` in the terminal*. 
+*If you are on OS X Yosemite and running Xcode 6.1, no further action is required; you can access the compiler with ```swiftc``` in the terminal*.
 
 Otherwise, I would suggest adding an alias to our bash profile for convenience.
 
@@ -236,8 +235,8 @@ if userInput.count > 1 {
     // ...
 
 } else {
-    
-    // No arguments received (other than the path to our script). 
+
+    // No arguments received (other than the path to our script).
     // Handle this appropriately.
     // ...
 }
@@ -257,7 +256,7 @@ If you need a little more power in your script or you want to leverage some exis
 
 ## Creating an Alias to a Script
 If you want to be able to call your shiny new Swift program from anywhere, you will have to create an alias to it in your Bash Profile.
-http://www.maclife.com/article/columns/terminal_101_creating_aliases_commands 
+http://www.maclife.com/article/columns/terminal_101_creating_aliases_commands
 
 -->
 
@@ -292,7 +291,7 @@ Below is an index of all the example scripts, in order, along with a brief descr
     $ /usr/bin/xcodebuild -version
     ```
 
-    which should return something like: 
+    which should return something like:
 
     ```bash
     Xcode 6.1.1
@@ -321,7 +320,7 @@ Below is an index of all the example scripts, in order, along with a brief descr
     /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc
     ```
 
-    *If you are on OS X Yosemite and running Xcode 6.1, no further action is required; you can access the compiler with ```swiftc``` in the terminal*. 
+    *If you are on OS X Yosemite and running Xcode 6.1, no further action is required; you can access the compiler with ```swiftc``` in the terminal*.
 
     Otherwise, I would suggest adding an alias to our bash profile for convenience.
 
@@ -358,4 +357,3 @@ http://www.cocoanetics.com/2011/12/command-line-tools-tutorial-1/
 https://medium.com/swift-programming/1-learn-swift-by-running-scripts-73fdf8507f4b
 
  -->
-
